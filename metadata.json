@@ -1,0 +1,7 @@
+{
+  "name": "AI Crop Doctor",
+  "description": "An AI-powered application to help farmers diagnose crop diseases from leaf images, monitor environmental conditions with simulated IoT sensors, and receive treatment recommendations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
